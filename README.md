@@ -111,6 +111,7 @@ Figure 3. Test-set confusion matrices, ROC curve and precision-recall curve for 
 ```
 heart-disease-risk-mlp-brfss/
 ├── README.md
+├── LICENSE
 ├── CITATION.cff
 ├── requirements.txt
 ├── notebooks/
@@ -138,4 +139,4 @@ Supervised by Prof. Kishor Kumar Adhikari.
 
 ## Licence
 
-No code licence has been added yet. The data keeps its own terms and is not included here.
+The code is released under the [MIT License](LICENSE). The data keeps its own terms and is not included here.
