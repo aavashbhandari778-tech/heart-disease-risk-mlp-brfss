@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Heart Disease Risk Classification from Behavioural Survey Data Using a Multilayer Perceptron"
+abstract: "A multilayer perceptron classifies self-reported heart disease from BRFSS health and lifestyle variables."
+type: software
+authors:
+  - family-names: Bhandari
+    given-names: Aavash
+    affiliation: "Seoul Christian University"
+repository-code: "https://github.com/aavashbhandari778-tech/heart-disease-risk-mlp-brfss"
+version: "1.0.0"
+date-released: "2026-12-11"
+keywords:
+  - machine-learning
+  - classification
+  - imbalanced-data
+  - tensorflow

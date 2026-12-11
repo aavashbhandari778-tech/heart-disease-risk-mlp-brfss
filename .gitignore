@@ -1,0 +1,10 @@
+data/*
+!data/README.md
+artifacts/
+*.keras
+*.h5
+*.joblib
+*.pt
+.ipynb_checkpoints/
+__pycache__/
+.env
